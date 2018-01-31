@@ -12,7 +12,7 @@ Welcome to the markdown tutorial
       * bsjnsjnjn
   
   ndmsd | snkakamk | jnksnaksm
-  kmkmk | nkmkmkm  | nnmkmks
+  --- | --- | ---
   mml   | njnjn    | njnksnndksmd
 
 
