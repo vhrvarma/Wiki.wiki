@@ -7,6 +7,4 @@ Welcome to the markdown tutorial
 
   **ndjndjndksn**
 
-  *nsasnak
-  +nsnskank
-  -njddjsndskdn
+  
